@@ -13,10 +13,8 @@ for an existing engine, and runs that engine as a child process:
 - **[Psiphon](https://github.com/Psiphon-Labs/psiphon-tunnel-core)** (its ConsoleClient) for your own Psiphon
   servers, chained behind sing-box
 
-> **Status:** a personal project, early but usable. Tested on Linux (CachyOS) with real servers in
-> Tunnel and proxy modes. Windows builds and passes the tests in CI but hasn't been run on Windows yet.
-> Android (sing-box and OpenVPN, Tunnel and Proxy-only modes) works on a real phone; see [Android](#android).
-> OpenVPN has only been tested locally. It hasn't had a security review.
+> **Status:** a personal project, early but usable. Tested on Linux (CachyOS), Windows and [Android](#android) with real servers in
+> Tunnel and proxy modes. OpenVPN hasn't had a security review.
 
 ## Features
 
